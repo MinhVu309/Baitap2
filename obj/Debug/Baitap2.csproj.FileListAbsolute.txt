@@ -1,0 +1,10 @@
+C:\MINHVU\PhamMinhVu-2380602596-TH3\Baitap2\bin\Debug\Baitap2.exe.config
+C:\MINHVU\PhamMinhVu-2380602596-TH3\Baitap2\bin\Debug\Baitap2.exe
+C:\MINHVU\PhamMinhVu-2380602596-TH3\Baitap2\bin\Debug\Baitap2.pdb
+C:\MINHVU\PhamMinhVu-2380602596-TH3\Baitap2\obj\Debug\Baitap2.csproj.AssemblyReference.cache
+C:\MINHVU\PhamMinhVu-2380602596-TH3\Baitap2\obj\Debug\Baitap2.Form1.resources
+C:\MINHVU\PhamMinhVu-2380602596-TH3\Baitap2\obj\Debug\Baitap2.Properties.Resources.resources
+C:\MINHVU\PhamMinhVu-2380602596-TH3\Baitap2\obj\Debug\Baitap2.csproj.GenerateResource.cache
+C:\MINHVU\PhamMinhVu-2380602596-TH3\Baitap2\obj\Debug\Baitap2.csproj.CoreCompileInputs.cache
+C:\MINHVU\PhamMinhVu-2380602596-TH3\Baitap2\obj\Debug\Baitap2.exe
+C:\MINHVU\PhamMinhVu-2380602596-TH3\Baitap2\obj\Debug\Baitap2.pdb
